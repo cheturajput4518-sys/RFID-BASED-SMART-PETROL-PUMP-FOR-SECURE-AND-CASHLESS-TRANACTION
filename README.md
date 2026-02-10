@@ -1,0 +1,2 @@
+# RFID-BASED-SMART-PETROL-PUMP-FOR-SECURE-AND-CASHLESS-TRANACTION
+When the vehicle arrives at the petrol pump, the RFID reader scans the card to identify and authenticate the user. After successful verification, the user enters the required amount of fuel, and the system automatically dispenses the exact quantity. The corresponding amount is deducted from the user’s account, and the transaction details displayed
